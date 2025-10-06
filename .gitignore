@@ -1,0 +1,126 @@
+# Flutter specific
+/build/
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/android/app/debug.keystore
+/ios/Flutter/flutter_export_environment.sh
+/ios/Pods/
+
+# Spring Boot specific
+/target/
+/*.log
+/*.jar
+/*.war
+/*.class
+/*.properties
+/*.yml
+/*.yaml
+/*.xml
+/*.json
+/*.conf
+/*.sh
+/*.bat
+/.env
+/.idea/
+/.vscode/
+/node_modules/
+/python-env/
+/venv/
+/__pycache__/
+/dist/
+/static/
+/media/
+/uploads/
+/cache/
+/tests/
+
+# Node.js specific
+/node_modules/
+/npm-debug.log*
+/yarn-error.log*
+
+# Python specific
+/venv/
+/pip-log.txt
+/*.pyc
+/*.pyo
+/*.pyd
+/.tox/
+/.eggs/
+/build/
+/distribute.egg-info/
+/dist/
+/htmlcov/
+/lib/
+/lib64/
+/logs/
+/reports/
+/site-packages/
+/tests/__pycache__/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swn
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.envrc
+.env.localrc
+.env.developmentrc
+.env.testrc
+.env.productionrc
+
+# Logs
+*.log
+*.log.*
+*.out
+*.err
+*.tmp
+*.bak
+*.swp
+*.swn
+*.swo
+
+# Database files
+*.sqlite3
+*.db
+*.sql
+*.csv
+*.jsonl
+*.parquet
+*.avro
+*.orc
+*.hdf5
+*.mat
+
+# Cache files
+*.cache
+*.tmp
+*.bak
+*.swp
+*.swn
+*.swo
+
+# Test coverage
+coverage/
+htmlcov/
+coverage.xml
+lcov.info
